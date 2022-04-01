@@ -1,3 +1,1 @@
 Login
-Alocação
-Usuario
