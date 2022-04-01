@@ -1,3 +1,0 @@
-* oi
-* beijo
-* tchau
